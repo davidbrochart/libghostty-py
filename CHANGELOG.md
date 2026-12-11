@@ -1,6 +1,6 @@
 <!-- do not remove -->
 
-## Unreleased
+## 0.3.3 — libghostty-py
 
 - Bundle libghostty-vt 1.1.0 in release wheels.
 
